@@ -1,9 +1,28 @@
-👋
+# Welkom in de wiki
+Welkom in de wiki van mijn feature voor blok tech. Hierin leg ik alles over de feature uit en vertel ik hoe dingen werken zoals de template engine, database en API.
 
-This is an example wiki for blok tech. This is **not a template** but more of a blueprint. It will get you up and running quickly with the minimum requirements for your documentation but don't take it _as is_. Add more topics and pages once you get going.
+# Inhoud:
+## Concept
+* [Ideas & Concept](https://github.com/JeffTC72/Project-Tech/wiki/concept)
+* [Job Stories](https://github.com/JeffTC72/Project-Tech/wiki/story)
+* [Requirements](https://github.com/JeffTC72/Project-Tech/wiki/requirements)
+* [Wireflow](https://github.com/JeffTC72/Project-Tech/wiki/wireflow)
+* [Interface](https://github.com/JeffTC72/Project-Tech/wiki/interface)
+* [Design & Styling](https://github.com/JeffTC72/Project-Tech/wiki/design)
 
-We highly recommend you [clone this wiki](https://docs.github.com/en/github/building-a-strong-community/adding-or-editing-wiki-pages#adding-or-editing-wiki-pages-locally) to your local machine with and write markdown with the comfort of your code editor instead of editing straight in the browser.
+## Configuration
+* [Version Control](https://github.com/JeffTC72/Project-Tech/wiki/git)
+* [Text Editor](https://github.com/JeffTC72/Project-Tech/wiki/editor)
+* [Command Line](https://github.com/JeffTC72/Project-Tech/wiki/cli)
+* [Coding standards](https://github.com/JeffTC72/Project-Tech/wiki/standards)
+* [Linters](https://github.com/JeffTC72/Project-Tech/wiki/linters)
+* [Deployment](https://github.com/JeffTC72/Project-Tech/wiki/deployment)
+## Server-side
+* [Templating engine](https://github.com/JeffTC72/Project-Tech/wiki/templating)
+* [Database structure](https://github.com/JeffTC72/Project-Tech/wiki/database)
+## Client-side
+* [Progressive Enhancement](https://github.com/JeffTC72/Project-Tech/wiki/pe)
+* [API](https://github.com/JeffTC72/Project-Tech/wiki/api)
 
-You can edit the `_Sidebar.md_` file to create a custom table of contents. You can update your personal information in the `_Footer.md_`.
-
-> Make sure you also edit the paths to the corrent page in your _Sidebar component
+## Meta 
+* [Resources](https://github.com/JeffTC72/Project-Tech/wiki/resources)

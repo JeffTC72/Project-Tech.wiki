@@ -17,10 +17,8 @@
 * [Templating engine](https://github.com/JeffTC72/Project-Tech/wiki/templating)
 * [Database structure](https://github.com/JeffTC72/Project-Tech/wiki/database)
 ## Client-side
-* [JavaScript concepts](https://github.com/JeffTC72/Project-Tech/wiki/javascript)
-* [Component](https://github.com/JeffTC72/Project-Tech/wiki/component)
+* [Progressive Enhancement](https://github.com/JeffTC72/Project-Tech/wiki/pe)
+* [API](https://github.com/JeffTC72/Project-Tech/wiki/api)
 
 ## Meta 
-* [Feedback](https://github.com/JeffTC72/Project-Tech/wiki/feedback)
-* [Progress](https://github.com/JeffTC72/Project-Tech/wiki/progress)
 * [Resources](https://github.com/JeffTC72/Project-Tech/wiki/resources)

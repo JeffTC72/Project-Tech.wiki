@@ -1,2 +1,2 @@
 # Design
-![Style](/public/images/style)
+![Style](/public/images/style.jpg)

@@ -1,2 +1,2 @@
 Lo-Fi wireflow:
-![Wireflow](public/images/wireflow.jpg)
+![Wireflow](/public/images/wireflow.jpg)

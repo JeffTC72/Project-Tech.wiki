@@ -6,12 +6,14 @@ Commands voor navigeren door bestanden:
 2. `ls`: Laat alle bestanden en folders in de huidige directory zien.
 3. `touch`: Maak een bestand.
 4. `rm`: Verwijder een bestand.
+
 Commands voor communiceren met GitHub:
 1. `git clone`: Clone een repository. Om een lokale versie van de repo te maken.
 2. `git add .`: Maak bestanden klaar om te committen.
 3. `git commit -m 'txt'`: Commit bestanden naar GitHub met een beschrijving
 4. `git push`: Stuur de bestanden naar GitHub
 5. `checkout`: Om van branch te veranderen.
+
 Command voor node:
 1. `npm init`: Maak een package.json.
 2. `npm install (package)`: Installeer een package.

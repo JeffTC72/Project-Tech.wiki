@@ -2,7 +2,7 @@
 Hier onder staan Mi-Fi schermen van het prototype. Ik ben voor een donker thema met neon kleuren gegaan omdat goed past bij de doelgroep. Als je een profiel opent is alles redelijk 'in your face', dat is goed want dan heb je meteen wat je kwam zoeken.
 
 Profiel pagina:
-![Profiel pagina](public/images/profilepage.jpg)
+![Profiel pagina](https://github.com/JeffTC72/Project-Tech/blob/main/public/images/profilepage.jpg)
 Games toevoegen pagina:
 ![Games toevoegen pagina](public/images/addform.jpg)
 
